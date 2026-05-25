@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SENAI Jaú | Cursos Profissionalizantes</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            senai: {
+              red: '#E30613',
+              dark: '#0F172A'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Theme Toggle -->
+  <script>
+    function toggleTheme() {
+      document.documentElement.classList.toggle('dark')
+    }
+  </script>
+</head>
+
+<body class="bg-white text-slate-800 dark:bg-slate-950 dark:text-white transition-colors duration-300">
+
+  <!-- ========================= -->
+  <!-- HEADER -->
+  <!-- ========================= -->
+  <header class="fixed top-0 w-full z-50 backdrop-blur-md bg-white/80 dark:bg-slate-900/80 border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+      <!-- Logo -->
+      <div class="flex items-center gap-3">
+        <div class="bg-senai-red text-white px-3 py-2 rounded-lg font-bold">
+          SENAI
+        </div>
+        <div>
+          <h1 class="font-bold text-lg">SENAI Jaú</h1>
+          <p class="text-sm text-slate-500 dark:text-slate-400">
+            Formação Profissional
+          </p>
+        </div>
+      </div>
+
+      <!-- Navigation -->
+      <nav class="hidden md:flex gap-8 font-medium">
+        <a href="#cursos" class="hover:text-senai-red transition">Cursos</a>
+        <a href="#areas" class="hover:text-senai-red transition">Áreas</a>
+        <a href="#sobre" class="hover:text-senai-red transition">Sobre</a>
+        <a href="#contato" class="hover:text-senai-red transition">Contato</a>
+      </nav>
+
+      <!-- Actions -->
+      <div class="flex items-center gap-4">
+        <button
+          onclick="toggleTheme()"
+          class="p-2 rounded-lg border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition"
+          aria-label="Alternar tema"
+        >
+          🌙
+        </button>
+
+        <button class="hidden md:block bg-senai-red hover:bg-red-700 text-white px-5 py-2 rounded-lg font-semibold transition">
+          Inscreva-se
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ========================= -->
+  <!-- HERO -->
+  <!-- ========================= -->
+  <section class="pt-36 pb-20 px-6">
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
+
+      <!-- Content -->
+      <div>
+        <span class="bg-red-100 dark:bg-red-900/30 text-senai-red px-4 py-2 rounded-full text-sm font-semibold">
+          Educação Profissional de Qualidade
+        </span>
+
+        <h2 class="mt-6 text-5xl md:text-6xl font-extrabold leading-tight">
+          Prepare-se para o
+          <span class="text-senai-red">mercado do futuro</span>
+        </h2>
+
+        <p class="mt-6 text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
+          Cursos técnicos e profissionalizantes em tecnologia, mecânica industrial
+          e indústria calçadista com infraestrutura moderna e professores experientes.
+        </p>
+
+        <div class="mt-8 flex flex-wrap gap-4">
+          <button class="bg-senai-red hover:bg-red-700 text-white px-8 py-4 rounded-xl font-semibold transition shadow-lg shadow-red-500/20">
+            Conheça os Cursos
+          </button>
+
+          <button class="border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 px-8 py-4 rounded-xl font-semibold transition">
+            Visitar Unidade
+          </button>
+        </div>
+
+        <!-- Stats -->
+        <div class="mt-12 grid grid-cols-3 gap-6">
+          <div>
+            <h3 class="text-3xl font-bold text-senai-red">+30</h3>
+            <p class="text-sm text-slate-500">Cursos</p>
+          </div>
+
+          <div>
+            <h3 class="text-3xl font-bold text-senai-red">95%</h3>
+            <p class="text-sm text-slate-500">Empregabilidade</p>
+          </div>
+
+          <div>
+            <h3 class="text-3xl font-bold text-senai-red">+5k</h3>
+            <p class="text-sm text-slate-500">Alunos</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Image -->
+      <div class="relative">
+        <img
+          src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop"
+          alt="Laboratório de tecnologia"
+          class="rounded-3xl shadow-2xl object-cover h-[600px] w-full"
+        />
+
+        <!-- Floating Card -->
+        <div class="absolute -bottom-8 -left-8 bg-white dark:bg-slate-900 p-6 rounded-2xl shadow-2xl border border-slate-200 dark:border-slate-800">
+          <p class="text-sm text-slate-500">Novas turmas abertas</p>
+          <h4 class="font-bold text-xl mt-1">
+            Tecnologia & Indústria 4.0
+          </h4>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================= -->
+  <!-- CURSOS -->
+  <!-- ========================= -->
+  <section id="cursos" class="py-24 px-6 bg-slate-50 dark:bg-slate-900/50">
+    <div class="max-w-7xl mx-auto">
+
+      <div class="text-center max-w-3xl mx-auto">
+        <span class="text-senai-red font-semibold uppercase tracking-wider">
+          Áreas de Formação
+        </span>
+
+        <h2 class="mt-4 text-4xl font-bold">
+          Cursos em destaque
+        </h2>
+
+        <p class="mt-4 text-slate-600 dark:text-slate-300">
+          Capacitação profissional alinhada às necessidades da indústria moderna.
+        </p>
+      </div>
+
+      <!-- Cards -->
+      <div class="mt-16 grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- Tecnologia -->
+        <article class="group bg-white dark:bg-slate-950 rounded-3xl overflow-hidden border border-slate-200 dark:border-slate-800 hover:-translate-y-2 transition duration-300 shadow-lg">
+
+          <img
+            src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop"
+            alt="Curso de tecnologia"
+            class="h-56 w-full object-cover group-hover:scale-105 transition duration-500"
+          />
+
+          <div class="p-8">
+            <span class="text-sm font-semibold text-senai-red">
+              Tecnologia
+            </span>
+
+            <h3 class="mt-3 text-2xl font-bold">
+              Desenvolvimento & TI
+            </h3>
+
+            <p class="mt-4 text-slate-600 dark:text-slate-300 leading-relaxed">
+              Programação, automação, desenvolvimento web e soluções digitais.
+            </p>
+
+            <button class="mt-6 text-senai-red font-semibold hover:underline">
+              Saiba mais →
+            </button>
+          </div>
+        </article>
+
+        <!-- Mecânica -->
+        <article class="group bg-white dark:bg-slate-950 rounded-3xl overflow-hidden border border-slate-200 dark:border-slate-800 hover:-translate-y-2 transition duration-300 shadow-lg">
+
+          <img
+            src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?q=80&w=1200&auto=format&fit=crop"
+            alt="Curso de mecânica"
+            class="h-56 w-full object-cover group-hover:scale-105 transition duration-500"
+          />
+
+          <div class="p-8">
+            <span class="text-sm font-semibold text-senai-red">
+              Mecânica
+            </span>
+
+            <h3 class="mt-3 text-2xl font-bold">
+              Mecânica Industrial
+            </h3>
+
+            <p class="mt-4 text-slate-600 dark:text-slate-300 leading-relaxed">
+              Usinagem, manutenção, CNC e processos industriais avançados.
+            </p>
+
+            <button class="mt-6 text-senai-red font-semibold hover:underline">
+              Saiba mais →
+            </button>
+          </div>
+        </article>
+
+        <!-- Calçados -->
+        <article class="group bg-white dark:bg-slate-950 rounded-3xl overflow-hidden border border-slate-200 dark:border-slate-800 hover:-translate-y-2 transition duration-300 shadow-lg">
+
+          <img
+            src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1200&auto=format&fit=crop"
+            alt="Curso de calçados"
+            class="h-56 w-full object-cover group-hover:scale-105 transition duration-500"
+          />
+
+          <div class="p-8">
+            <span class="text-sm font-semibold text-senai-red">
+              Calçados
+            </span>
+
+            <h3 class="mt-3 text-2xl font-bold">
+              Design e Produção
+            </h3>
+
+            <p class="mt-4 text-slate-600 dark:text-slate-300 leading-relaxed">
+              Formação especializada na indústria calçadista e desenvolvimento de produtos.
+            </p>
+
+            <button class="mt-6 text-senai-red font-semibold hover:underline">
+              Saiba mais →
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= -->
+  <!-- DIFERENCIAIS -->
+  <!-- ========================= -->
+  <section id="areas" class="py-24 px-6">
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+
+      <!-- Image -->
+      <div>
+        <img
+          src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop"
+          alt="Alunos SENAI"
+          class="rounded-3xl shadow-2xl"
+        />
+      </div>
+
+      <!-- Content -->
+      <div>
+        <span class="text-senai-red uppercase tracking-wider font-semibold">
+          Diferenciais
+        </span>
+
+        <h2 class="mt-4 text-4xl font-bold leading-tight">
+          Estrutura moderna para formação completa
+        </h2>
+
+        <div class="mt-10 space-y-8">
+
+          <div class="flex gap-5">
+            <div class="w-14 h-14 rounded-2xl bg-red-100 dark:bg-red-900/20 flex items-center justify-center text-2xl">
+              💻
+            </div>
+
+            <div>
+              <h3 class="font-bold text-xl">
+                Laboratórios de Tecnologia
+              </h3>
+
+              <p class="mt-2 text-slate-600 dark:text-slate-300">
+                Ambientes preparados para desenvolvimento de software e automação.
+              </p>
+            </div>
+          </div>
+
+          <div class="flex gap-5">
+            <div class="w-14 h-14 rounded-2xl bg-red-100 dark:bg-red-900/20 flex items-center justify-center text-2xl">
+              ⚙️
+            </div>
+
+            <div>
+              <h3 class="font-bold text-xl">
+                Equipamentos Industriais
+              </h3>
+
+              <p class="mt-2 text-slate-600 dark:text-slate-300">
+                Máquinas modernas utilizadas pela indústria atual.
+              </p>
+            </div>
+          </div>
+
+          <div class="flex gap-5">
+            <div class="w-14 h-14 rounded-2xl bg-red-100 dark:bg-red-900/20 flex items-center justify-center text-2xl">
+              👟
+            </div>
+
+            <div>
+              <h3 class="font-bold text-xl">
+                Indústria Calçadista
+              </h3>
+
+              <p class="mt-2 text-slate-600 dark:text-slate-300">
+                Formação alinhada ao polo calçadista da região de Jaú.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================= -->
+  <!-- CTA -->
+  <!-- ========================= -->
+  <section class="py-24 px-6">
+    <div class="max-w-6xl mx-auto bg-gradient-to-r from-red-700 to-red-500 rounded-[40px] p-12 text-white text-center shadow-2xl">
+
+      <h2 class="text-4xl md:text-5xl font-extrabold">
+        Transforme seu futuro profissional
+      </h2>
+
+      <p class="mt-6 text-lg text-red-100 max-w-2xl mx-auto">
+        Inscreva-se nos cursos do SENAI Jaú e prepare-se para as oportunidades da indústria moderna.
+      </p>
+
+      <div class="mt-10 flex flex-wrap justify-center gap-4">
+        <button class="bg-white text-red-700 hover:bg-slate-100 px-8 py-4 rounded-xl font-bold transition">
+          Fazer Inscrição
+        </button>
+
+        <button class="border border-white/30 hover:bg-white/10 px-8 py-4 rounded-xl font-bold transition">
+          Entrar em Contato
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================== -->
+  <!-- FOOTER -->
+  <!-- ========================== -->
+  <footer id="contato" class="border-t border-slate-200 dark:border-slate-800 py-12 px-6">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+
+      <div>
+        <h3 class="font-bold text-xl">
+          SENAI Jaú
+        </h3>
+
+        <p class="mt-2 text-slate-500">
+          Educação profissional para indústria e tecnologia.
+        </p>
+      </div>
+
+      <div class="flex gap-6 text-slate-500">
+        <a href="#" class="hover:text-senai-red transition">Instagram</a>
+        <a href="#" class="hover:text-senai-red transition">Facebook</a>
+        <a href="#" class="hover:text-senai-red transition">LinkedIn</a>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>
